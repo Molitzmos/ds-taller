@@ -1,6 +1,6 @@
 <?php 
 if($_POST){
-    require_once 'modelo/autos.php';
+    require_once 'modelo/auto.php';
 
     $p = new Auto();
     $p->Marca = $_POST['marca'];
